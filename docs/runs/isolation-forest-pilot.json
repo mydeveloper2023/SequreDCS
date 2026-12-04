@@ -1,0 +1,21 @@
+{
+  "scope": "one normal capture; exploratory held-out window alert rate",
+  "dataset_sha256": "50dc3a76a7d58eae3ae5c9f12d81674dbffc8dcdba66b2ec208074cde819dd45",
+  "features": [
+    "mean_ip_length",
+    "asdu_presence_fraction"
+  ],
+  "window_rows": 100,
+  "split": "contiguous windows 60/20/20 by file order",
+  "training_windows": 353,
+  "calibration_windows": 118,
+  "test_windows": 118,
+  "model": "IsolationForest",
+  "estimators": 64,
+  "random_state": 42,
+  "scikit_learn": "1.8.0",
+  "calibration_quantile": 0.99,
+  "threshold": 0.5644352061226393,
+  "alerts": 25,
+  "alert_rate": 0.211864406779661
+}
