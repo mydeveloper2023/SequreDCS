@@ -1,0 +1,21 @@
+{
+  "dataset_sha256": "50dc3a76a7d58eae3ae5c9f12d81674dbffc8dcdba66b2ec208074cde819dd45",
+  "window_rows": 100,
+  "unused_tail_rows": 30,
+  "training_windows": 353,
+  "calibration_windows": 118,
+  "test_windows": 118,
+  "calibration_quantile": 0.99,
+  "models": {
+    "length": {
+      "threshold": 0.03067896060352051,
+      "alerts": 45,
+      "alert_rate": 0.3813559322033898
+    },
+    "length_and_asdu_presence": {
+      "threshold": 0.07999999999999996,
+      "alerts": 48,
+      "alert_rate": 0.4067796610169492
+    }
+  }
+}

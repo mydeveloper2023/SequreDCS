@@ -12,3 +12,5 @@
 [باز کردن آزمون ورودی در Google Colab](https://colab.research.google.com/github/mydeveloper2023/SequreDCS/blob/main/code/notebooks/01_dataset_check.ipynb)
 
 اجرای پیش‌فرض فقط گزارش را نمایش می‌دهد. گزینهٔ `SAVE_TO_DRIVE` گزارش JSON را پس از مجوز Google در `MyDrive/SequreDCS/dataset-checks` ذخیره می‌کند.
+
+[اولین ارزیابی نرخ هشدار روی ترافیک عادی IEC 104](docs/runs/normal-baseline.md)
