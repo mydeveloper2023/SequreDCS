@@ -20,3 +20,5 @@ python code/export_pilot_table.py docs/runs/normal-baseline.json docs/runs/isola
 ```
 
 اسکریپت هش داده، مشخصات پنجره، تعداد پنجره‌های سه بخش و صدک تنظیم آستانه را تطبیق می‌دهد. جدول تولیدشده در یک سند آزمایشی با pdfLaTeX ساخته شد.
+
+برای تولید هر سه خروجی در یک فرمان، `python code/reproduce_pilot.py PATH_TO_NEW_OUTPUT_DIR` را از ریشهٔ مخزن اجرا کنید. همان مسیر در [نوت‌بوک Colab](../../code/notebooks/02_isolation_forest_pilot.ipynb) استفاده می‌شود. نوت‌بوک شناسهٔ Commit را کنار خروجی‌ها ثبت می‌کند.
