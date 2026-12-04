@@ -1,4 +1,42 @@
 {
+  "feature_distributions": {
+    "train": {
+      "mean_packet_length_bytes": {
+        "min": 54.19,
+        "median": 59.65,
+        "max": 61.9
+      },
+      "asdu_presence_fraction": {
+        "min": 0.39,
+        "median": 0.65,
+        "max": 0.75
+      }
+    },
+    "calibration": {
+      "mean_packet_length_bytes": {
+        "min": 58.75,
+        "median": 60.28,
+        "max": 61.54
+      },
+      "asdu_presence_fraction": {
+        "min": 0.6,
+        "median": 0.68,
+        "max": 0.74
+      }
+    },
+    "test": {
+      "mean_packet_length_bytes": {
+        "min": 54.82,
+        "median": 60.04,
+        "max": 62.11
+      },
+      "asdu_presence_fraction": {
+        "min": 0.42,
+        "median": 0.665,
+        "max": 0.76
+      }
+    }
+  },
   "dataset_sha256": "50dc3a76a7d58eae3ae5c9f12d81674dbffc8dcdba66b2ec208074cde819dd45",
   "window_rows": 100,
   "unused_tail_rows": 30,

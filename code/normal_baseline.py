@@ -51,7 +51,21 @@ def evaluate(raw):
         alerts = sum(score > threshold for score in scores(test, width))
         models[name] = {"threshold": threshold, "alerts": alerts, "alert_rate": alerts / len(test)}
 
+    # Summarize distribution shifts without using test windows to fit thresholds.
+    distributions = {}
+    for name, partition in (("train", train), ("calibration", calibration), ("test", test)):
+        lengths, asdu_shares = zip(*partition)
+        distributions[name] = {
+            "mean_packet_length_bytes": {
+                "min": min(lengths), "median": median(lengths), "max": max(lengths)
+            },
+            "asdu_presence_fraction": {
+                "min": min(asdu_shares), "median": median(asdu_shares), "max": max(asdu_shares)
+            },
+        }
+
     return {
+        "feature_distributions": distributions,
         "dataset_sha256": verified["sha256"],
         "window_rows": WINDOW_ROWS,
         "unused_tail_rows": verified["rows"] % WINDOW_ROWS,
