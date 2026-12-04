@@ -16,3 +16,5 @@
 اجرای پیش‌فرض فقط گزارش را نمایش می‌دهد. گزینهٔ `SAVE_TO_DRIVE` گزارش JSON را پس از مجوز Google در `MyDrive/SequreDCS/dataset-checks` ذخیره می‌کند.
 
 [اولین ارزیابی نرخ هشدار روی ترافیک عادی IEC 104](docs/runs/normal-baseline.md)
+
+[اجرای مدل آزمایشی یادگیری ماشین IEC 104 در Colab](https://colab.research.google.com/github/mydeveloper2023/SequreDCS/blob/main/code/notebooks/02_isolation_forest_pilot.ipynb) · [روش و نتیجهٔ آزمایش](docs/runs/isolation-forest-pilot.md)
