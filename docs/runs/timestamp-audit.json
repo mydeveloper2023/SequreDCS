@@ -1,0 +1,23 @@
+{
+  "normal": {
+    "sha256": "50dc3a76a7d58eae3ae5c9f12d81674dbffc8dcdba66b2ec208074cde819dd45",
+    "rows": 58930,
+    "equal_adjacent_timestamps": 1,
+    "elapsed_seconds": "244500.582231000",
+    "p99_gap_seconds": "15.212606000",
+    "max_gap_seconds": "19.987321000"
+  },
+  "scenario": {
+    "sha256": "e228cdc9bcbf5149ed06cb358063ea044a8336bf3fbb81ee76c8ddac46a7fbc2",
+    "rows": 57863,
+    "equal_adjacent_timestamps": 1,
+    "elapsed_seconds": "244500.582231000",
+    "p99_gap_seconds": "15.318876000",
+    "max_gap_seconds": "3637.290485000"
+  },
+  "row_overlap": {
+    "matched": 57863,
+    "normal_only": 1067,
+    "scenario_only": 0
+  }
+}
